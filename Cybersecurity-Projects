@@ -1,6 +1,99 @@
-Cybersecurity-Projects
-│
-├── Secure-Network-Architecture
-├── STRIDE-Threat-Modeling
-├── Disaster-Recovery-Planning
-└── Cyber-Threat-Intelligence
+# Secure Network Architecture
+
+## Project Overview
+
+This project presents the design of a secure enterprise network architecture developed as part of a cybersecurity training program.
+
+The objective was to design a secure, scalable and resilient infrastructure while identifying potential threats and implementing appropriate security controls.
+
+---
+
+## Objectives
+
+* Design a secure enterprise network
+* Apply cybersecurity best practices
+* Segment network resources
+* Identify threats and vulnerabilities
+* Implement security controls
+
+---
+
+## Architecture Components
+
+### External Layer
+
+* Internet
+* Remote Users
+* VPN Access
+
+### Perimeter Security
+
+* Firewall
+* DMZ
+* Web Server
+* Mail Server
+
+### Internal Network
+
+* Active Directory
+* File Server
+* User Workstations
+* Management Network
+
+### Security Services
+
+* SIEM
+* IDS/IPS
+* Endpoint Protection
+* Logging Infrastructure
+
+---
+
+## Threat Modeling
+
+The STRIDE methodology was used to identify potential threats.
+
+### Threat Categories
+
+* Spoofing
+* Tampering
+* Repudiation
+* Information Disclosure
+* Denial of Service
+* Elevation of Privilege
+
+---
+
+## Security Controls
+
+* Network Segmentation
+* Multi-Factor Authentication
+* Access Control Policies
+* Centralized Logging
+* Backup Procedures
+* Security Monitoring
+
+---
+
+## Deliverables
+
+* Logical Network Diagram
+* STRIDE Analysis
+* Risk Assessment
+* Security Recommendations
+
+---
+
+## Skills Demonstrated
+
+* Network Architecture Design
+* Cybersecurity Fundamentals
+* Threat Modeling
+* Risk Analysis
+* Security Controls Implementation
+
+---
+
+## Status
+
+Completed as part of cybersecurity training and continuously updated with new improvements and lessons learned.
